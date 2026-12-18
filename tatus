@@ -1,0 +1,164 @@
+[1mdiff --git a/data/daily_raw_2025-11-14.json b/data/daily_raw_2025-11-14.json[m
+[1mdeleted file mode 100644[m
+[1mindex 6376efd..0000000[m
+[1m--- a/data/daily_raw_2025-11-14.json[m
+[1m+++ /dev/null[m
+[36m@@ -1,816 +0,0 @@[m
+[31m-{[m
+[31m-  "milliyet": {[m
+[31m-    "Koç": {[m
+[31m-      "genel": "Sabrınızın karşılığını almaya çok yakınsınız.",[m
+[31m-      "aşk": "Partnerinizin bir sözü canınızı sıkabilir ama altında başka bir niyet var.",[m
+[31m-      "para": "Küçük bir ödeme sizi rahatlatabilir.",[m
+[31m-      "sağlık": "Baş ağrısı veya boyun gerginliği hissedebilirsiniz."[m
+[31m-    },[m
+[31m-    "Boğa": {[m
+[31m-      "genel": "Sakinliğiniz bugün en güçlü tarafınız olacak.",[m
+[31m-      "aşk": "Eski bir konu yeniden açılabilir; bu sefer çözülüyor.",[m
+[31m-      "para": "Harcamalarda ölçülü olun.",[m
+[31m-      "sağlık": "Boyun ve omuz ağrısı hissedebilirsiniz."[m
+[31m-    },[m
+[31m-    "İkizler": {[m
+[31m-      "genel": "Fikirleriniz değer görüyor, dikkat çekiyorsunuz.",[m
+[31m-      "aşk": "Partnerinizle aranızdaki iletişim bugün her şeyi belirliyor.",[m
+[31m-      "para": "Ufak kazançlar veya iade haberleri gelebilir.",[m
+[31m-      "sağlık": "Uykusuzluk ve yorgunluk artabilir."[m
+[31m-    },[m
+[31m-    "Yengeç": {[m
+[31m-      "genel": "Sakinliğinizle fark yaratıyorsunuz.",[m
+[31m-      "aşk": "Kalbiniz geçmişte takılı kalmasın; bugün yeni bir enerji var.",[m
+[31m-      "para": "Küçük bir masraf planlarınızı etkileyebilir.",[m
+[31m-      "sağlık": "Mide hassasiyetine dikkat."[m
+[31m-    },[m
+[31m-    "Aslan": {[m
+[31m-      "genel": "Öne çıkmak için çabalamayın; zaten fark ediliyorsunuz.",[m
+[31m-      "aşk": "Partnerinizin ilgisi moralinizi düzeltebilir.",[m
+[31m-      "para": "Lüks harcamalara dikkat edin.",[m
+[31m-      "sağlık": "Stres kaynaklı yorgunluk olabilir."[m
+[31m-    },[m
+[31m-    "Başak": {[m
+[31m-      "genel": "Sessiz ama üretken bir gün.",[m
+[31m-      "aşk": "Fazla detaycı davranmayın; akışta kalın.",[m
+[31m-      "para": "Küçük bir ödeme ya da gecikme olabilir.",[m
+[31m-      "sağlık": "Baş ağrısı ve boyun tutulması olabilir."[m
+[31m-    },[m
+[31m-    "Terazi": {[m
+[31m-      "genel": "Sabrınızın meyvesini almaya çok yakınsınız.",[m
+[31m-      "aşk": "Partnerinizle ciddi bir konuşma yapabilirsiniz.",[m
+[31m-      "para": "Küçük bir gelir artışı moral verebilir.",[m
+[31m-      "sağlık": "Bel ağrısı veya kas gerginliği olabilir."[m
+[31m-    },[m
+[31m-    "Akrep": {[m
+[31m-      "genel": "Sessizce ama sağlam adımlar atıyorsunuz.",[m
+[31m-      "aşk": "Geçmişte kapanmayan bir konu bugün yeniden açılabilir.",[m
+[31m-      "para": "Parasal bir konuda netlik geliyor.",[m
+[31m-      "sağlık": "Stres kaynaklı yorgunluk olabilir."[m
+[31m-    },[m
+[31m-    "Yay": {[m
+[31m-      "genel": "Yeni bir hedef belirliyorsunuz.",[m
+[31m-      "aşk": "Kalbiniz birini özlüyor olabilir; duygularınızı bastırmayın.",[m
+[31m-      "para": "Eski bir ödeme haberi sevindirebilir.",[m
+[31m-      "sağlık": "Uykusuzluk veya baş ağrısı olabilir."[m
+[31m-    },[m
+[31m-    "Oğlak": {[m
+[31m-      "genel": "Uzun vadeli bir adım atmak için iyi bir gün.",[m
+[31m-      "aşk": "Partnerinizle güven konuşması yapılabilir.",[m
+[31m-      "para": "Parasal konularda rahatlama var.",[m
+[31m-      "sağlık": "Diz ve eklem ağrısı olabilir."[m
+[31m-    },[m
+[31m-    "Kova": {[m
+[31m-      "genel": "Yeni bir teklif veya iş fikri duyabilirsiniz.",[m
+[31m-      "aşk": "Yeni biriyle tanışma enerjisi yüksek.",[m
+[31m-      "para": "Gereksiz harcamalardan uzak durun.",[m
+[31m-      "sağlık": "Dolaşım sorunlarına dikkat."[m
+[31m-    },[m
+[31m-    "Balık": {[m
+[31m-      "genel": "Sessiz ilerlemek bugün en doğru tercih.",[m
+[31m-      "aşk": "Kalbiniz geçmişte kalmasın; yeniye alan açın.",[m
+[31m-      "para": "Küçük bir kazanç sizi sevindirebilir.",[m
+[31m-      "sağlık": "Ruhsal yorgunluk olabilir; dinlenin."[m
+[31m-    }[m
+[31m-  },[m
+[31m-  "hurriyet": {[m
+[31m-    "Koç": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Hayata dair bir inancınızı, bugün fevri bir şekilde savunma ihtiyacı hissedebilirsiniz. Daha önce gözden kaçırdığınız bir detayın, seyahat planınızda bir aksaklık yaratması muhtemel. Bir konudaki haklılığınızı kanıtlamak yerine, bilginizdeki bir eksiği tamamlamaya odaklanın.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Boğa": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Ortağınızla aranızdaki bir para meselesi, bugün ani bir gerginlikle tekrar konuşulabilir. Bir borcu kapatmak için aceleci bir eylemde bulunmayın; hesapta bir hata olabilir. Derin bir konuyu fevri bir dürüstlükle açmak yerine, önce kendi niyetinizi sorgulayın.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "İkizler": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Partnerinizle aranızdaki kapanmamış bir konu, bugün fevri bir konuşmayla yeniden alevlenebilir. Haklılığınızı kanıtlamak için aceleci bir savunmaya geçmek yerine, sadece karşınızdakini dinleyin. Önemli bir anlaşmayı imzalamadan önce, gözden kaçırdığınız bir maddeyi bulmaya odaklanın.  ",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Yengeç": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: İş yerinizdeki bir görevi aceleyle bitirmeye çalışmak, daha önce yaptığınız bir hatayı tekrarlatabilir. Bir iş arkadaşınızın sözünü yanlış anlayıp, fevri bir savunmaya geçebilirsiniz. Sağlığınızla ilgili bir belirtiyi abartmak yerine, somut nedenlerini araştırın.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Aslan": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Yaratıcı bir projenizi, \"yeterince iyi olmadığı\" düşüncesiyle öfkeyle bırakma eğilimi gösterebilirsiniz. Romantik bir konuda fevri bir itirafta bulunmadan önce, niyetinizin net olup olmadığını sorgulayın. Keyif aldığınız bir konuda \"ben bilirim\" inadınız, bugünkü neşenizi kaçırabilir.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Başak": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Aile içinde, kapanmadığını fark ettiğiniz bir konu bugün hararetli bir tartışmayı tetikleyebilir. Evinizle ilgili bir tadilat planını aceleyle başlatmayın; ölçümlerde bir hata olabilir. Bir inancınızı ailenize dayatmanız, bugünkü ev huzurunuzu bozabilir; sakin kalmayı seçin.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Terazi": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Bir kardeşinizle olan o malum anlaşmazlık, bugün dikkatsiz bir sözle yeniden tetiklenebilir. Bir e-postayı veya mesajı göndermeden önce, aşırı dürüst ve kırıcı olup olmadığını kontrol edin. Kısa bir yolculuk planındaki aksaklıklar, zihinsel olarak sizi fazlasıyla gerebilir.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Akrep": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Bütçenizi aşan bir harcama yapmak için fevri bir dürtü hissedebilirsiniz; durup düşünün. Değerlerinizi savunurken, karşınızdakinin bakış açısını gözden kaçırmanız muhtemel. Birine verdiğiniz borcu bugün fevri bir şekilde geri istemeniz, gerginlik yaratabilir.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Yay": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Kendinizi ifade ederken, sözlerinizin beden dilinizle çeliştiğini fark edebilirsiniz. Enerjiniz çok yüksek ancak dağınık; yeni bir şeye başlamak yerine, yarım kalan bir işe odaklanın. Dış görünüşünüzle ilgili fevri bir karar vermeden önce, neden değişiklik istediğinizi sorgulayın.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Oğlak": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Bastırdığınız bir öfke, bugün beklenmedik bir şekilde, yanlış kişiye patlayabilir. Bir sırrınızı fevri bir şekilde açıklama dürtüsüne karşı dikkatli olmanız gerekebilir. Kendi kendinizi sabote ettiğiniz bir alışkanlığa dönme isteğini fark edip, direnmeyi seçin.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Kova": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Bir arkadaş grubunuzdaki o malum fikir ayrılığı, bugün tekrar hararetli bir tartışmaya dönüşebilir. Gelecek planlarınızı aceleyle savunmak yerine, planınızdaki bir mantık hatasını düzeltmeye odaklanın. Sosyal çevrenizle ilgili bir sözün, bugün yanlış anlaşıldığını fark edebilirsiniz.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Balık": {[m
+[31m-      "genel": "Uzman Astrolog Aygül Aydın, günlük burç yorumları: Kariyerinizle ilgili daha önce verdiğiniz bir sözün, bugün aceleyle sorgulanmasıyla yüzleşebilirsiniz. Bir otorite figürüne karşı fevri bir çıkış yapmak yerine, argümanlarınızı somut verilerle hazırlayın. Topluluk önünde, daha önce yaptığınız bir hatayı tekrarlama endişesiyle aceleci davranabilirsiniz; yavaşlayın.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    }[m
+[31m-  },[m
+[31m-  "ntv": {[m
+[31m-    "Koç": {[m
+[31m-      "genel": "24.07.2025 08:10 Koç Bugün içinde güçlü bir kararlılık duygusu taşıyorsun. Yarım bıraktığın işleri tamamlamak, söz verdiğin konuları nihayete erdirmek için ideal bir zaman. Enerjini daha sağlam ve planlı bir şekilde yönlendirdiğinde verimliliğin artıyor. Çevrenden “liderlik” enerjisiyle ayrışabilirsin. İş hayatında bir konuda söz senin olabilir, o yüzden kelimelerini özenle seçmelisin. Aşk hayatında ise gerginliklere açık bir gün; küçük meseleleri büyütmemeye dikkat et. Yalnızsan, kendinden emin biri seni etkileyebilir. Bugün, ne istediğini bilen ve bunun peşinden koşan bir Koç olarak kendini daha güçlü hissedeceksin. Boğa Bugün kendine daha çok dönmek, ruhunu besleyen şeylerle ilgilenmek sana çok iyi gelecek. Sessizliği, doğayı, huzuru arıyorsun. Duygusal olarak dalgalı bir gün olabilir; özellikle geçmişle ilgili bazı anılar beklenmedik şekilde su yüzüne çıkabilir. Maddi konularda ani kararlar almaktan kaçınmalısın. Harcama yapmadan önce iki kez düşün. Aşk hayatında ise huzur arayışındasın. Mevcut ilişkinde sakin bir liman hissi ön planda. Yalnızsan, seni gerçekten anlayan biriyle yolların kesişebilir. Bugün duygusal derinlikten kaçmadan, kendi içsel dünyana dürüstçe bakmalısın. İkizler Bugün sosyal enerjin oldukça yüksek. Arkadaş çevrende öne çıkabilir, fikirlerinle takdir toplayabilirsin. Yeni insanlarla tanışmak, farklı çevrelere girmek için uygun bir zaman. Ayrıca ekip çalışmaları veya ortak projelerde yaratıcı çözümler bulabilirsin. Aşk hayatında ise karşılıklı anlayış ve eğlence ön planda. Partnerinle bol bol gülmek, birlikte hayal kurmak ilişkinize taze bir soluk getirebilir. Yalnızsan, sosyal bir ortamda gelişen bir flört heyecan verebilir. Bugün senin için bağlantılar kurma ve bu bağlantılardan beslenme günü. Zihinsel uyum arayışı seni doğru kişilere yönlendirebilir. Yengeç Bugün sorumlulukların artabilir ama bu seni yıldırmasın, çünkü üstesinden gelebilecek güce sahipsin. Aileyle ilgili meselelerde dengeyi kurmak için çaba harcaman gerekebilir. Özellikle ebeveynlerle ilgili konular gündeme gelebilir. İş hayatında ise öne çıkmak ve emeklerinin karşılığını almak istiyorsun. Bugün, derin bir içsel güven arayışı içindesin. Bu güveni önce kendinde bulman gerekiyor. Aslan Bugün hayata dair büyük düşünceler içinde olabilirsin. Yeni hedefler koymak, vizyonunu genişletmek istiyorsun. Eğitimle ilgili fırsatlar doğabilir veya seyahat planları seni heyecanlandırabilir. Farklı kültürlerle ilgili konular ilgini çekebilir. Partnerinle fikir alışverişi yapmak sana keyif verebilir. Rutinden sıyrılıp keşfetmeye cesaret ettiğinde enerjin yükselecek. Cesaretin seni bambaşka yerlere taşıyabilir. Başak Bugün hayatının görünmeyen taraflarına ışık tutma arzun yüksek. İç dünyana dönüp bazı hesaplaşmalar yapabilirsin. Özellikle finansal konularda borçlar, yatırımlar ya da ortak gelirlerle ilgili detaylı bir değerlendirme gerekebilir. Gizli kalan bazı bilgilerin ortaya çıkması seni şaşırtabilir ama uzun vadede faydasını göreceksin. Bugün sezgilerin oldukça güçlü, onları küçümseme. Derinleşmekten korkmadığında, gerçekten sana iyi gelen şeyleri fark edeceksin. Terazi Bugün ikili ilişkilerde dengeyi sağlamak önceliğin olacak. Gerek iş ortaklıklarında ve duygusal bağlarında “adil” olma çaban takdir görecek. Karşı tarafın ihtiyaçlarına duyarlı davranmak, kendi taleplerini de net ifade etmekle dengede kalabilirsin. Aşk hayatında çözülmemiş meseleler konuşulabilir. Bugün \"biz olmak\" temasını güçlü hissedeceksin. Karşındakini anlamaya çalışırken, kendini daha iyi tanıma fırsatı da yakalayabilirsin. Akrep Bugün detaylar senin için her zamankinden daha önemli. Küçük ayrıntılar büyük resmi belirleyecek. İş ortamında titizlikle çalışmak sana artı puan kazandıracak. Sağlıkla ilgili ertelediğin bir konuyu tekrar gündeme alman faydalı olabilir. Aşk hayatında ise kontrol ihtiyacın artabilir ama fazlası bunaltıcı olabilir. Partnerine güvenmek ilişkinizi güçlendirir. Yalnızsan, birdenbire gelişen ama güçlü etkiler bırakan bir tanışma mümkün. Bugün küçük farkındalıklar, büyük değişimlerin kapısını aralayabilir. Kendini geliştirme ve sadeleşme yolunda atacağın adımlar sana içsel huzur getirecek. Yay Bugün içindeki maceracı ruh seni harekete geçmeye itebilir. Yeni deneyimlere açık ol, çünkü bugün yaşanacak bir gelişme uzun vadeli bir yolculuğun başlangıcı olabilir. Hobilerine vakit ayırmak, yaratıcı bir şeylerle ilgilenmek sana çok iyi gelebilir. Aşk hayatında romantizm ve coşku ön planda. Partnerinle birlikte eğlenceli planlar yapabilirsin. Yalnızsan, heyecan verici biriyle tanışmak için doğru zamandasın. Bugün, hayatı oyun gibi gör ve her anın tadını çıkar. Ne kadar kendin gibi olabilirsen, o kadar ışıldarsın. Coşkunun seni motive etmesine izin ver. Oğlak Bugün geçmişle hesaplaşmak ve içsel dengeyi sağlamak için elverişli bir gün. Aile bağların, köklerin, çocukluk anıların sana düşündüğünden daha fazla yön veriyor olabilir. Evle ilgili konular gündeme gelebilir. Aşk hayatında ise duygusal güvenliğe ihtiyaç duyuyorsun. Partnerinle birlikte ortak bir gelecek hayali kurmak seni motive edebilir. Yalnızsan aşk kendiliğinden kapıyı çalabilir. Bugün sakin kalıp dinlemeyi seçtiğinde hem çevreni hem kendini daha iyi anlayacaksın. Kova Bugün bilgi alışverişinin bol olacağı, bolca konuşup yazacağın bir gün olabilir. İletişim trafiği artıyor, özellikle dijital platformlarda aktif olmak fayda getirebilir. Yeni projeler, kısa yolculuklar ya da eğitimlerle ilgili fırsatlar gündeme gelebilir. Aşk hayatında partnerinle karşılıklı fikir alışverişi yaparak aranızdaki bağı güçlendirebilirsiniz. Yalnızsan, sohbetin derinliğiyle seni etkileyen biri radarına girebilir. Bugün zihinsel uyarılma kadar duygusal açıklık da önemli. Fikirlerini net şekilde ifade ederken empati kurmayı unutmazsan çevrendekileri kolayca etkileyebilirsin. Balık Bugün finansal konular üzerinde daha fazla düşünebilirsin. Gelirlerini artırmanın yollarını arayabilir ya da birikim planları yapabilirsin. Kendine verdiğin değeri artıracak adımlar atmak sana güç verecek. Aşk hayatında ise küçük jestler ve sadelik ön planda. Partnerinle maddi-manevi paylaşımınız seni daha güvende hissettirebilir. Yalnızsan, hayata karşı duruşu sana ilham verecek biriyle tanışman olası. Bugün, hayatındaki gerçek değerleri yeniden tanımlama günü olabilir. Sahip olduklarına şükretmeyi unutma.",[m
+[31m-      "aşk": null,[m
+[31m-      "para": null,[m
+[31m-      "sağlık": null[m
+[31m-    },[m
+[31m-    "Boğa": {[m
+[31m-      "genel": "24.07.2025 08:10 Koç Bugün içinde güçlü bir kararlılık duygusu taşıyorsun. Yarım bıraktığın işleri tamamlamak, söz verdiğin konuları nihayete erdirmek için ideal bir zaman. Enerjini daha sağlam ve planlı bir şekilde yönlendirdiğinde verimliliğin artıyor. Çevrenden “liderlik” enerjisiyle ayrışabilirsin. İş hayatında bir konuda söz senin olabilir, o yüzden kelimelerini özenle seçmelisin. Aşk hayatında ise gerginliklere açık bir gün; küçük meseleleri büyütmemeye dikkat et. Yalnızsan, kendinden emin biri seni etkileyebilir. Bugün, ne istediğini bilen ve bunun peşinden koşan bir Koç olarak kendini daha güçlü hissedeceksin. Boğa Bugün kendine daha çok dönmek, ruhunu besleyen şeylerle ilgilenmek sana çok iyi gelecek. Sessizliği, doğayı, huzuru arıyorsun. Duygusal olarak dalgalı bir gün olabilir; özellikle geçmişle ilgili bazı anılar beklenmedik şekilde su yüzüne çıkabilir. Maddi konularda ani kararlar almaktan kaçınmalısın. Harcama yapmadan önce iki kez düşün. Aşk hayatında ise huzur arayışındasın. Mevcut ilişkinde sakin bir liman hissi ön planda. Yalnızsan, seni gerçekten anlayan biriyle yolların kesişebilir. Bugün duygusal derinlikten kaçmadan, kendi içsel dünyana dürüstçe bakmalısın. İkizler Bugün sosyal enerjin oldukça yüksek. Arkadaş çevrende öne çıkabilir, fikirlerinle takdir toplayabilirsin. Yeni insanlarla tanışmak, farklı çevrelere girmek için uygun bir zaman. Ayrıca ekip çalışmaları veya ortak projelerde yaratıcı çözümler bulabilirsin. Aşk hayatında ise karşılıklı anlayış ve eğlence ön planda. Partnerinle bol bol gülmek, birlikte hayal kurmak ilişkinize taze bir soluk getirebilir. Yalnızsan, sosyal bir ortamda gelişen bir flört heyecan verebilir. Bugün senin için bağlantılar kurma ve bu bağlantılardan beslenme günü. Zihinsel uyum arayışı seni doğru kişilere yönlendirebilir. Yengeç Bugün sorumlulukların artabilir ama bu seni yıldırmasın, çünkü üstesinden gelebilecek güce sahipsin. Aileyle ilgili meselelerde dengeyi kurmak için çaba harcaman gerekebilir. Özellikle ebeveynlerle ilgili konular gündeme gelebilir. İş hayatında ise öne çıkmak ve emeklerinin karşılığını almak istiyorsun. Bugün, derin bir içsel güven arayışı içindesin. Bu güveni önce kendinde bulman gerekiyor. Aslan Bugün hayata dair büyük düşünceler içinde olabilirsin. Yeni hedefler koymak, vizyonunu genişletmek istiyorsun. Eğitimle ilgili fırsatlar doğabilir veya seyahat planları seni heyecanlandırabilir. Farklı kültürlerle ilgili konular ilgini çekebilir. Partnerinle fikir alışverişi yapmak sana keyif verebilir. Rutinden sıyrılıp keşfetmeye cesaret ettiğinde enerjin yükselecek. Cesaretin seni bambaşka yerlere taşıyabilir. Başak
